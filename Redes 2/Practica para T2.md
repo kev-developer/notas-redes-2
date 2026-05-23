@@ -1,4 +1,8 @@
-![e1c9d629a6bd2c73f275d6d49d389f7a.png](../_resources/e1c9d629a6bd2c73f275d6d49d389f7a.png)
+&nbsp;
+
+[Practica para T2.pkt](../_resources/Practica%20para%20T2.pkt)
+
+![e1c9d629a6bd2c73f275d6d49d389f7a.png](../_resources/e1c9d629a6bd2c73f275d6d49d389f7a-1.png)
 
 VLAN10: 192.168.10.0 /24
 
